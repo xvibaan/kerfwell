@@ -1,0 +1,4 @@
+.hero{padding:13px;margin:7px;gap:11px;border-radius:7px;color:#9aa3ad;background:#ffffff;font-size:11px;background:linear-gradient(purple,blue)}
+.card{backdrop-filter:blur(12px);box-shadow:0 30px 60px rgba(0,0,0,.4);transition:all .3s}
+.btn:hover{color:#000000}
+input{outline:none}

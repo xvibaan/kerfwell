@@ -1,0 +1,6 @@
+.card{padding:24px;margin:16px;border-radius:12px;color:#1c2420;background:#faf8f4;font-size:16px}
+.btn{transition:background-color .18s}
+.btn:hover{background:#e8e2d6}
+.btn:focus-visible{outline:2px solid #1c5c46}
+button:disabled{opacity:.5}
+@media (prefers-reduced-motion: reduce){*{transition:none}}

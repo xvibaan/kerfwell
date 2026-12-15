@@ -1,0 +1,12 @@
+[package]
+name = "kerfwell"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.78"
+description = "Premium finish checker for web UIs: spacing scale, type scale, contrast, radius and shadow consistency, interaction states"
+license = "MIT"
+keywords = ["css", "design", "lint", "ui", "accessibility"]
+categories = ["command-line-utilities"]
+
+[profile.release]
+opt-level = 3
