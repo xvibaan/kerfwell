@@ -1,7 +1,8 @@
-# kerfwell
+# kerfwell — Design Polish Skill + Rust UI Checker
 
-Give an existing website, product UI, or admin panel a premium
-finish — without making it look AI-generated.
+**A design-polish agent skill and dependency-free Rust CLI checker for premium UI, web design, and admin panels — without making them look AI-generated.**
+
+Give an existing website, product UI, or admin panel a premium finish.
 
 Premium here is quiet: one spacing rhythm, one type scale, one radius
 and shadow family, readable contrast, and every interactive state
@@ -190,3 +191,15 @@ text is included.
 MIT — see [LICENSE](LICENSE). You may use, copy, modify, and
 distribute this software, including commercially, provided the
 copyright and permission notices are kept.
+
+
+## More open-source projects by ViBAAN
+
+- [HostCode](https://github.com/xvibaan/hostcode) — native Rust code editor, no Electron, zero telemetry
+- [HostNavik](https://github.com/xvibaan/hostnavik) — Rust headless AI browser without Chromium
+- [apikhoj](https://github.com/xvibaan/apikhoj) — offline Rust CLI to search public APIs
+- [sansgloss](https://github.com/xvibaan/sansgloss) — Rust scanner for AI-generated-looking UI
+- [RozgarAI](https://github.com/xvibaan/rozgarai) — self-earning agent experiment, paper mode only
+- [HOST AI Hinglish Model](https://github.com/xvibaan/host-ai-hinglish-model) — small offline Hinglish LLM experiment
+
+Built in the open as part of HOST AI. Honest status over hype: if a project is staging, paper-mode, or not production-ready, its README says so.
