@@ -30,6 +30,10 @@ floor, not a design verdict: read
 [Limitations](#limitations--read-before-trusting-a-clean-run)
 before trusting a clean run.
 
+In short: a **design-polish skill** for the judgement calls, plus a
+**dependency-free Rust checker** for the parts code can prove. Neither
+replaces looking at the real, rendered page.
+
 ## What's inside
 
 | File | What it is |
